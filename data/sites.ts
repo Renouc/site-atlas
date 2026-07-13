@@ -861,4 +861,14 @@ export const sites: SiteRecord[] = [
     sortOrder: 840,
     status: "active",
   },
+  {
+    id: "whistle",
+    name: "Whistle",
+    url: "https://wproxy.org/",
+    description: "跨平台网络调试代理，支持抓包分析、请求改写、接口 Mock、代理转发与插件扩展。",
+    category: "开发",
+    tags: ["网络调试", "抓包", "代理", "Mock"],
+    sortOrder: 850,
+    status: "active",
+  },
 ];

@@ -9,6 +9,7 @@
 - 已补充 `reCAPTCHA Docs` 作为网站人机验证、风险评估与 Bot 防护的官方文档入口
 - 已补充 `Etherscan Docs`、`Alchemy Docs`、`Gas.zip`、`ChainList`、`React SVGR`、`Starship`、`Ghostty` 共 7 个开发与工具类条目
 - 已补充 `CryptoRank`、`深潮 TechFlow` 共 2 个 Web3 工具与资讯类条目
+- 已补充 `Whistle` 作为跨平台网络抓包、请求改写与接口 Mock 的开发工具入口
 - 已将当前活动工作单切换为 `WI-005`，并同步 `README.md` 入口
 - 已保持 `SiteRecord` 模型、现有分类与站点维护规则不变
 
@@ -32,6 +33,7 @@
 - `Starship` 保留用户提供的中文入口 `https://starship.rs/zh-CN/`
 - `CryptoRank` 保留用户提供的中文入口 `https://cryptorank.io/zh`，直接覆盖加密市场数据与分析场景
 - `深潮 TechFlow` 保留用户提供的中文入口 `https://www.techflowpost.com/zh-CN`，直接覆盖中文 Web3 资讯与深度内容场景
+- `Whistle` 使用官方中文入口 `https://wproxy.org/`，兼顾产品介绍、使用文档与更新日志导航
 
 ## 保留意见
 
@@ -43,6 +45,7 @@
 - `Dotenv` 可作为环境变量生态入口，但不应被误解为前端敏感信息保护方案；更适合放在配置管理语境下理解
 - `Cloudflare` 当前落库为官方中文主站；若后续使用场景明显偏向开发文档，可再评估是否补充 `developers.cloudflare.com` 作为更直接入口
 - `reCAPTCHA Docs` 属于较窄的安全/反滥用场景，但对网站表单、登录与关键操作的人机验证接入有明确复用价值，因此作为专项官方文档保留
+- `Whistle` 解密 HTTPS 流量需要在本地安装根证书，应仅在可信开发环境中使用；该安全边界不影响其作为网络调试工具的收录价值
 
 ## 影响范围
 
