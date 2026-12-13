@@ -1,9 +1,14 @@
 import NavigationShell from "@/components/navigation/NavigationShell";
 import ThemeToggle from "@/components/ThemeToggle";
 import { sites } from "@/data/sites";
+import { isActiveSite } from "@/lib/site-index";
 import { SITE_CATEGORIES } from "@/types/site";
 
 export default function Home() {
+  const visibleCategories = SITE_CATEGORIES.filter((category) =>
+    sites.some((site) => site.category === category && isActiveSite(site))
+  );
+
   return (
     <main className="mx-auto flex w-full max-w-7xl flex-1 flex-col px-6 py-12 sm:px-8 lg:px-10">
       <header className="mb-10">
@@ -24,7 +29,7 @@ export default function Home() {
         </div>
       </header>
 
-      <NavigationShell sites={sites} categories={SITE_CATEGORIES} />
+      <NavigationShell sites={sites} categories={visibleCategories} />
     </main>
   );
 }

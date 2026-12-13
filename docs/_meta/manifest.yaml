@@ -1,5 +1,5 @@
 version: 1
-updated_at: 2026-04-12
+updated_at: 2026-12-13
 
 entrypoints:
   repo_rules: AGENTS.md
@@ -285,6 +285,10 @@ assets:
     scope: current-task
     status: active
     upstream:
+      - product.ia
+      - design.ux-rules
+      - design.home-page-spec
+      - engineering.architecture
       - engineering.data-model
       - operations.maintenance
       - operations.content-workflow
@@ -293,6 +297,7 @@ assets:
       - 开发站点补充
       - 官方文档归一化
       - 轻量推荐筛选
+      - 站点归类、标签复用与空分类隐藏
 
 templates:
   - templates/doc-template-prd.md
