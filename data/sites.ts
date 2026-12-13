@@ -871,4 +871,14 @@ export const sites: SiteRecord[] = [
     sortOrder: 850,
     status: "active",
   },
+  {
+    id: "pinterest",
+    name: "Pinterest",
+    url: "https://www.pinterest.com/",
+    description: "搜索设计灵感，将喜欢的图片和视频按主题收藏到画板中。",
+    category: "设计",
+    tags: ["图片", "视觉素材", "灵感"],
+    sortOrder: 860,
+    status: "active",
+  },
 ];

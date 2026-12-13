@@ -10,6 +10,7 @@
 - 已补充 `Etherscan Docs`、`Alchemy Docs`、`Gas.zip`、`ChainList`、`React SVGR`、`Starship`、`Ghostty` 共 7 个开发与工具类条目
 - 已补充 `CryptoRank`、`深潮 TechFlow` 共 2 个 Web3 工具与资讯类条目
 - 已补充 `Whistle` 作为跨平台网络抓包、请求改写与接口 Mock 的开发工具入口
+- 已补充 `Pinterest`，归入 `设计`，方便查找视觉灵感并用画板整理参考素材
 - 已将当前活动工作单切换为 `WI-005`，并同步 `README.md` 入口
 - 已保持 `SiteRecord` 模型、现有分类与站点维护规则不变
 
@@ -34,6 +35,7 @@
 - `CryptoRank` 保留用户提供的中文入口 `https://cryptorank.io/zh`，直接覆盖加密市场数据与分析场景
 - `深潮 TechFlow` 保留用户提供的中文入口 `https://www.techflowpost.com/zh-CN`，直接覆盖中文 Web3 资讯与深度内容场景
 - `Whistle` 使用官方中文入口 `https://wproxy.org/`，兼顾产品介绍、使用文档与更新日志导航
+- `Pinterest` 保留用户提供的官方首页 `https://www.pinterest.com/`，与首页声明的规范地址一致
 
 ## 保留意见
 
