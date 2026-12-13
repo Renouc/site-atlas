@@ -21,6 +21,15 @@
 - 对比整理前的 88 个站点，仅上述 9 项有变化。用原有站名和标签在“全部”下检索，265 个不同查询均保留原有结果
 - 浏览器验证了搜索、切换分类、重置及置顶刷新。渲染测试覆盖空库、草稿、归档和分类恢复，类型检查与生产构建通过
 
+## 新增 15 个精选站点
+
+- AI / LLM（4）收录 Context7、Repomix 中文、Agent Skills 和 Skills.sh。Agent Skills 用于查阅规范，Skills.sh 用于查找技能
+- 开发（5）收录 React Hook Form、TSConfig 中文参考、Supabase、Semantic Versioning 中文和 Keep a Changelog 中文
+- 设计（4）收录 Refero Styles、CTA.gallery、tweakcn 和 Scroll Shaders
+- 学习（2）收录 Bulletproof React 和 Feature-Sliced Design 中文。后者仅保留 `fsd.how` 的中文概览
+- Context7 和 Bulletproof React 直达项目仓库。Skills.sh 使用跳转后的 `https://www.skills.sh/`
+- 15 个入口均可访问。原有 88 条记录及排序保持不变，生产构建的首页共显示 103 张卡片，已核对链接、分类和关键词检索
+
 ## 本轮归一化
 
 - `Zustand` 使用 `https://zustand.docs.pmnd.rs/getting-started/introduction`，替代原始候选中的 `/learn/...` 路径
